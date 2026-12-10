@@ -6,6 +6,25 @@ A Flutter-based navigation and AI assistant app built for Filipino motorcycle ri
 
 **Current Version: v0.06** | 69 Dart files | ~16,250 lines of code | ₱0 budget
 
+## 🗓️ Build & Session Timeline
+
+Chronological, galing mismo sa commit history (34 commits, **Jun 12 → Jul 1, 2026**).
+
+| Petsa (2026) | Milestone |
+|---|---|
+| **Jun 12** | v0.01: rider navigation app para sa PH riders |
+| **Jun 13** | Light/dark theme system |
+| **Jun 14** | v0.02 + README; lipat mula Mapbox → OpenStreetMap (libre, walang API key); Google-Maps-style search (origin/destination), Luzon preset cities; fuel calculator, booking hotspots, rider safety screens; nav engine PH bounds check, GPS Manila fallback, iba pang fixes |
+| **Jun 15** | Mas detalyadong map tiles, bottom nav + dashboard analytics |
+| **Jun 16** | POI overlay (category browsing) |
+| **Jun 18** | Offline map tiles (FMTC v10), offline POI cache (SQLite), Smart Knowledge Base (100+ PH rider topics), on-device LLM infra (Gemma 2B) |
+| **Jun 19** | Gemini Flash online AI + storage optimization (~2.1 GB → ~250 MB), voice commands, Trip Worth Calculator (SULIT / PUWEDE NA / LUGI), Flood & Weather Alerts (Open-Meteo), v0.05 |
+| **Jun 20–21** | Wireframe PDF, portfolio PDF, at demo video (`docs/portfolio/`; ang 22 MB demo video ay local-only) |
+| **Jun 22** | v0.06 Phase 1–3: crash detection, speed monitor, fatigue tracker, dynamic ETA, night mode, Taglish voice guidance, speed-aware announcements |
+| **Jun 23** | v0.06 Phase 4–5: route hazard monitor + 8 bagong voice commands, auto-listen mode, periodic status updates; README update |
+| **Jul 1** | Clean architecture refactor (domain layer, repositories, DI, command handlers) |
+| **Dec 10** | `docs/` added (portfolio PDF, wireframe + generator scripts, 11 app screenshots) + timeline |
+
 ## Features
 
 ### Navigation & Maps
